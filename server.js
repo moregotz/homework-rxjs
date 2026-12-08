@@ -11,6 +11,7 @@ const app = express();
 const PORT = 9999;
 
 app.use(express.static(path.join(__dirname, 'public')));
+app.use(cors());
 
 let unreadMessages = [];
 
