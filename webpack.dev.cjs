@@ -1,20 +1,18 @@
 const path = require('path');
-const webpack = require('webpack');
 const { merge } = require('webpack-merge');
 const common = require('./webpack.common');
 
 module.exports = merge(common, {
   mode: 'development',
-  output: {
-    publicPath: '/',
-  },
+  entry: './src/index.js',
   devServer: {
-    static: path.resolve(__dirname, 'dist'),
+    static: {
+      directory: path.resolve(__dirname, 'dist'),
+      publicPath: '/homework-rxjs/',
+    },
     port: 8080,
-    historyApiFallback: true,
+    proxy: {
+      '/messages': 'http://localhost:9999',
+    },
   },
-
-  plugins: [
-    new webpack.HotModuleReplacementPlugin(),
-  ],
 });

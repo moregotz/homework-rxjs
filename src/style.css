@@ -9,6 +9,7 @@ body {
     background-color: rgb(173, 199, 223);
     color: #2b2b2b;
     min-height: 100vh;
+    justify-content: center;
 }
 
 .root {
@@ -22,6 +23,7 @@ body {
     width: 100%;
     max-width: 900px;
     display: flex;
+    margin-top: 5%;
     flex-direction: column;
     gap: 20px;
 }
@@ -107,11 +109,11 @@ body {
 
 .col-date {
     width: 25%;
-    text-align: right;
+    text-align: left;
 }
 
 td.col-date {
-    text-align: right;
+    text-align: left;
 }
 
 .empty-row td {

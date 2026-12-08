@@ -1,7 +1,8 @@
-import MessagesPage from './js/app.js';
+import MessagesPage from './app.js';
 import './style.css';
 
 document.addEventListener('DOMContentLoaded', () => {
-    const app = new MessagesPage(document.body);
+    const root = document.querySelector('.root');
+    const app = new MessagesPage(root);
     app.init();
 });

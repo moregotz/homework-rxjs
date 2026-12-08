@@ -6,7 +6,8 @@ module.exports = {
   target: 'web',
   output: {
     path: path.resolve(__dirname, 'dist'),
-    publicPath: '',
+    filename: '[name].js',
+    publicPath: '/homework-rxjs/',
   },
   module: {
     rules: [
@@ -22,22 +23,6 @@ module.exports = {
         use: [
           {
             loader: 'html-loader',
-          },
-        ],
-      },
-      {
-        test: /\.(mp3|mp4|wav|ogg|webm)$/,
-        type: 'asset/resource',
-      },
-      {
-        test: /\.(png|jpg|gif)$/i,
-        use: [
-          {
-            loader: 'url-loader',
-            options: {
-              limit: 8192,
-              name: 'assets/[hash].[ext]',
-            },
           },
         ],
       },
