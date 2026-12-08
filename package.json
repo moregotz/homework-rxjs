@@ -12,7 +12,7 @@
     "node": "node server.js",
     "coverage": "jest --coverage",
     "ci": "start-test :8080 test",
-    "deploy": "cd dist && git init && git add . && git commit -m \"Deploy\" && git branch -M gh-pages && git push -f https://github.com/moregotz/ahj-media.git gh-pages && cd .."
+    "deploy": "npm run build && gh-pages -d dist"
   },
   "engines": {
     "node": ">=16.0.0 <19.0.0"
