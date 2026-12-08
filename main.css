@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: rgb(173, 199, 223);
+    color: #2b2b2b;
+    min-height: 100vh;
+    justify-content: center;
+}
+
+.root {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.main_page {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    margin-top: 5%;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.header {
+    background: rgb(222, 236, 249);
+    border-radius: 14px;
+    padding: 18px 22px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__title {
+    font-size: 20px;
+    color: rgb(68, 105, 138);
+    font-weight: 600;
+}
+
+.header__status {
+    font-size: 13px;
+    color: rgb(68, 105, 138);
+}
+
+.messages-table {
+    width: 100%;
+    background: rgb(222, 236, 249);
+    border-radius: 14px;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.messages-table thead {
+    background: rgb(68, 105, 138);
+    color: #fff;
+}
+
+.messages-table th {
+    padding: 12px 18px;
+    text-align: left;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.messages-table td {
+    padding: 12px 18px;
+    font-size: 14px;
+    border-top: 1px solid rgba(68, 105, 138, 0.15);
+}
+
+.messages-table tbody tr {
+    transition: background 0.15s ease;
+}
+
+.messages-table tbody tr:hover {
+    background: rgba(68, 105, 138, 0.08);
+}
+
+.messages-table tbody tr.new-message {
+    animation: highlight 1.2s ease;
+}
+
+@keyframes highlight {
+    0% {
+        background: rgba(68, 105, 138, 0.25);
+    }
+
+    100% {
+        background: transparent;
+    }
+}
+
+.col-from {
+    width: 30%;
+}
+
+.col-subject {
+    width: 45%;
+}
+
+.col-date {
+    width: 25%;
+    text-align: left;
+}
+
+td.col-date {
+    text-align: left;
+}
+
+.empty-row td {
+    text-align: center;
+    color: rgb(68, 105, 138);
+    padding: 30px;
+    font-style: italic;
+}
