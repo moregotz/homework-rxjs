@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Corp Messenger</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="root">
+    <div class="main_page">
+      <header class="header">
+        <h1 class="header__title">Входящие сообщения</h1>
+        <div class="header__status" id="status">Ожидание соединения…</div>
+      </header>
+
+      <table class="messages-table" id="messages">
+        <thead>
+          <tr>
+            <th class="col-from">От</th>
+            <th class="col-subject">Тема</th>
+            <th class="col-date">Получено</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+
+</html>
